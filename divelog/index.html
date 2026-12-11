@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DiveLog — privacy</title>
+<style>
+  body { margin: 0; background: #F2EFE8; color: #0E1A1C; font: 17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  header { background: #0B3B45; color: #fff; padding: 40px 24px 32px; }
+  header h1 { margin: 0; font-size: 32px; letter-spacing: -0.5px; }
+  header p { margin: 8px 0 0; color: #CFE6E9; }
+  main { max-width: 680px; margin: 0 auto; padding: 24px; }
+  h2 { font-size: 20px; margin: 32px 0 8px; }
+  ul { padding-left: 20px; }
+  .muted { color: #5B6B6E; font-size: 15px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>DiveLog</h1>
+  <p>A lightweight scuba logbook for Android. Works offline, no account needed.</p>
+</header>
+<main>
+  <p>DiveLog lets you log dives, trips, dive sites, photos and certification cards on your phone. This page explains what happens to that data.</p>
+
+  <h2 id="privacy">Privacy policy</h2>
+  <p><strong>Your logbook stays on your phone.</strong> DiveLog has no server and no account. It doesn't collect analytics, show ads or share anything with anyone.</p>
+
+  <h2>Google Drive backup (optional)</h2>
+  <p>If you choose <em>Sign in with Google</em> in Settings, DiveLog asks for one permission: <code>drive.appdata</code>. With it, DiveLog can:</p>
+  <ul>
+    <li>save backup files of your logbook (dives, trips, sites, certificates, photos and settings) in a hidden app folder in <strong>your own</strong> Google Drive;</li>
+    <li>read those backup files back when you restore.</li>
+  </ul>
+  <p>DiveLog can't see, read or change any other file in your Drive. The backups go straight from your phone to your Drive; no one else, including the developer, receives them. Your Google email is shown only inside the app so you know which account is used.</p>
+  <p>You can stop at any time: <em>Sign out</em> in DiveLog's Settings, or remove DiveLog's access in your Google Account under Security → Third-party apps & services. Removing that access deletes the backup folder.</p>
+
+  <h2>Sharing</h2>
+  <p>When you share a dive card or a <code>.divelog</code> file, DiveLog hands it to the Android share menu, and you choose who gets it. Nothing is sent unless you choose to share.</p>
+
+  <h2>Permissions on your phone</h2>
+  <ul>
+    <li><strong>Camera / photos:</strong> only when you add a photo to a dive, site or certificate. Photos are made smaller and kept inside the app.</li>
+    <li><strong>Network:</strong> only for Google Drive backup and app updates.</li>
+  </ul>
+
+  <h2>Deleting your data</h2>
+  <p>Uninstalling DiveLog deletes everything on the phone. Backups in Drive are deleted when you remove DiveLog's access as described above.</p>
+
+  <p class="muted">Questions: use the support email shown on Google's sign-in screen for DiveLog. Last updated December 2026.</p>
+</main>
+</body>
+</html>
