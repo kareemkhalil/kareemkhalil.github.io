@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Homeshelf: privacy</title>
+<style>
+  body { margin: 0; background: #F5F0E8; color: #2B2119; font: 17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  header { background: #1F5A43; color: #fff; padding: 40px 24px 32px; }
+  header h1 { margin: 0; font-size: 32px; letter-spacing: -0.5px; }
+  header p { margin: 8px 0 0; color: #DCEBE2; }
+  main { max-width: 680px; margin: 0 auto; padding: 24px; }
+  h2 { font-size: 20px; margin: 32px 0 8px; }
+  ul { padding-left: 20px; }
+  a { color: #1F5A43; }
+  .muted { color: #6B5D50; font-size: 15px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Homeshelf</h1>
+  <p>A home library for the paper books you own. Works offline, no account needed.</p>
+</header>
+<main>
+  <p>Homeshelf lets you keep a list of your books on shelves, scan a book's barcode to add it, track what you are reading, and remember who borrowed which book. It is not an e-reader. This page explains what happens to your data.</p>
+
+  <h2 id="privacy">Privacy policy</h2>
+  <p><strong>Your library stays on your phone.</strong> Homeshelf has no server and no account, and it shows no ads. The developer never receives your library, your notes or the names of the people you lend books to. The few things that involve other companies are described below, and each one is something you start.</p>
+
+  <h2>Looking up a book</h2>
+  <p>When you scan a barcode or type an ISBN, Homeshelf sends <strong>only that ISBN</strong> to <a href="https://openlibrary.org/privacy">Open Library</a> and <a href="https://policies.google.com/privacy">Google Books</a> to get the title, author and cover picture. Nothing else about you or your library is sent with it. The cover picture is then saved on your phone.</p>
+
+  <h2>Buying Homeshelf Pro (optional)</h2>
+  <p>Payment is handled by Google Play; Homeshelf never sees your card. To know who has bought Pro, Homeshelf uses <a href="https://www.revenuecat.com/privacy">RevenueCat</a>. It receives a random ID made for your install, your purchase history for Homeshelf, and technical details such as the app version and country. It does not receive your library, name or email.</p>
+
+  <h2>Google Drive backup (optional, Pro)</h2>
+  <p>If you choose <em>Sign in with Google</em> in Settings, Homeshelf asks for one permission: <code>drive.appdata</code>. With it, Homeshelf can:</p>
+  <ul>
+    <li>save backup files of your library (books, shelves, reading progress, loans, notes, cover photos and settings) in a hidden app folder in <strong>your own</strong> Google Drive;</li>
+    <li>read those backup files back when you restore.</li>
+  </ul>
+  <p>Homeshelf can't see, read or change any other file in your Drive. The backups go straight from your phone to your Drive; no one else, including the developer, receives them. Your Google email is shown only inside the app so you know which account is used.</p>
+  <p>You can stop at any time: <em>Sign out</em> in Homeshelf's Settings, or remove Homeshelf's access in your Google Account under Security → Third-party apps &amp; services. Removing that access deletes the backup folder.</p>
+
+  <h2>Backup files and sharing</h2>
+  <p>When you save a backup file or export your list, Homeshelf hands the file to the Android share menu, and you choose where it goes. Nothing is sent unless you choose to share it.</p>
+
+  <h2>Permissions on your phone</h2>
+  <ul>
+    <li><strong>Camera:</strong> only while you scan a barcode or take a photo of a cover. Barcodes are read on the phone.</li>
+    <li><strong>Photos:</strong> only when you pick a picture to use as a cover. It is made smaller and kept inside the app.</li>
+    <li><strong>Notifications:</strong> only for the reminders you set to get a lent book back. They are made on your phone.</li>
+    <li><strong>Network:</strong> only for book lookups, Google Drive backup, buying or restoring Pro, app updates and links you tap.</li>
+  </ul>
+
+  <h2>Deleting your data</h2>
+  <p>Uninstalling Homeshelf deletes everything on the phone. Backups in Drive are deleted when you remove Homeshelf's access as described above.</p>
+
+  <p class="muted">Questions: use the support email shown on Google's sign-in screen for Homeshelf. Last updated December 2026.</p>
+</main>
+</body>
+</html>
