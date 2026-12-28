@@ -1,0 +1,16 @@
+<!-- App icon. From design/mockup.html, template B. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="14 14 80 80">
+  <rect width="108" height="108" fill="#0f5c6e"/>
+  <g>
+    <circle cx="54" cy="54" r="26" fill="none" stroke="#d3e9ee" stroke-opacity=".35" stroke-width="2.5"/>
+    <circle cx="54.0" cy="28.0" r="11.5" fill="#f0b429" fill-opacity=".35"/>
+    <circle cx="54.0" cy="28.0" r="8" fill="#f0b429"/>
+    <circle cx="76.5" cy="41.0" r="7" fill="#d3e9ee"/>
+    <circle cx="76.5" cy="67.0" r="7" fill="#d3e9ee"/>
+    <circle cx="54.0" cy="80.0" r="7" fill="#d3e9ee"/>
+    <circle cx="31.5" cy="67.0" r="7" fill="#d3e9ee"/>
+    <circle cx="31.5" cy="41.0" r="7" fill="#d3e9ee"/>
+    <circle cx="54" cy="54" r="14" fill="#faf5f1"/>
+    <path d="M47.5 54.5l4.5 4.5 8.5-9" fill="none" stroke="#0f5c6e" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
