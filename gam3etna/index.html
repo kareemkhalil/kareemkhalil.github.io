@@ -35,8 +35,8 @@
   <h3>تحديثات التطبيق</h3>
   <p>عند فتح التطبيق، يسأل خدمة <a href="https://expo.dev/privacy">Expo</a> عن وجود إصدار أحدث. تستلم Expo رقمًا عشوائيًا خاصًا بهذه النسخة من التطبيق، وإصدار التطبيق، وعنوان الإنترنت (IP)، وتقريرًا قصيرًا عن الخطأ إذا فشل تشغيل تحديث. ويقرأ التطبيق أيضًا ملفًا عامًا صغيرًا من موقعه على GitHub ليعرف هل إصدارك ما زال مدعومًا. لا يحتوي أي من ذلك على بيانات الجمعية، وكله يُرسل مشفّرًا.</p>
 
-  <h3>شراء بريميوم (اختياري)</h3>
-  <p>يتم الدفع عن طريق Google Play أو App Store، ولا يرى التطبيق بيانات بطاقتك. لمعرفة من اشترى بريميوم، نستخدم <a href="https://www.revenuecat.com/privacy">RevenueCat</a>، وتستلم رقمًا عشوائيًا خاصًا بنسختك، ومشترياتك في هذا التطبيق، وبيانات فنية مثل إصدار التطبيق والدولة. لا تستلم بيانات الجمعية ولا اسمك ولا بريدك.</p>
+  <h3>شراء PRO (اختياري)</h3>
+  <p>يتم الدفع عن طريق Google Play أو App Store، ولا يرى التطبيق بيانات بطاقتك. لمعرفة من اشترى PRO، نستخدم <a href="https://www.revenuecat.com/privacy">RevenueCat</a>، وتستلم رقمًا عشوائيًا خاصًا بنسختك، ومشترياتك في هذا التطبيق، وبيانات فنية مثل إصدار التطبيق والدولة. لا تستلم بيانات الجمعية ولا اسمك ولا بريدك.</p>
 
   <h3>النسخ الاحتياطي على Google Drive (اختياري)</h3>
   <p>إذا سجّلت الدخول بحساب Google، يطلب التطبيق إذنًا واحدًا هو <code dir="ltr">drive.appdata</code>، ليحفظ نسخة من بيانات الجمعيات في مجلد مخفي خاص بالتطبيق في <strong>حسابك أنت</strong>، ويقرأها عند الاستعادة. لا يستطيع التطبيق رؤية أي ملف آخر في Drive. تنتقل النسخة من هاتفك إلى حسابك مباشرة، ولا يستلمها المطوّر. يظهر بريدك داخل التطبيق فقط لتعرف الحساب المستخدم. يمكنك تسجيل الخروج من الإعدادات في أي وقت، أو إلغاء إذن التطبيق من حساب Google، وعندها تُحذف النسخ.</p>
@@ -52,7 +52,7 @@
     <li><strong>جهات الاتصال:</strong> فقط عندما تضيف عضوًا من هاتفك. يقرأ التطبيق أسماء جهات الاتصال وأرقامها ليعرضها لك في قائمة تختار منها، ولا يحفظ إلا اسم من تختاره ورقمه مع بيانات الجمعية. لا يحفظ القائمة نفسها ولا يرسلها، ولا يغيّر جهات الاتصال.</li>
     <li><strong>الإشعارات:</strong> لتذكيرك بموعد السداد ويوم القبض. تُنشأ على هاتفك.</li>
     <li><strong>البصمة أو الوجه:</strong> فقط إذا فعّلت القفل. يتحقق الهاتف نفسه، ولا يستلم التطبيق بصمتك.</li>
-    <li><strong>الإنترنت:</strong> للتحديثات، وشراء بريميوم أو استعادته، والنسخ على Drive، والروابط التي تفتحها.</li>
+    <li><strong>الإنترنت:</strong> للتحديثات، وشراء PRO أو استعادته، والنسخ على Drive، والروابط التي تفتحها.</li>
   </ul>
 
   <h3>حذف بياناتك</h3>
@@ -66,7 +66,7 @@
     <p><strong>Your circle's data stays on your phone.</strong> That includes names, phone numbers, amounts and transfer details. There is no server, no account and no ads, and the developer never receives this data.</p>
     <ul>
       <li><strong>App updates:</strong> when it opens, the app asks <a href="https://expo.dev/privacy">Expo</a> for a newer version. Expo receives a random ID for your install, the app version, your IP address and, if an update failed to start, a short error report. The app also reads a small public file from its website, hosted by GitHub. All of it is sent encrypted.</li>
-      <li><strong>Buying Premium (optional):</strong> Google Play or the App Store takes the payment. <a href="https://www.revenuecat.com/privacy">RevenueCat</a> receives a random ID, your purchases in this app, and technical details such as app version and country.</li>
+      <li><strong>Buying PRO (optional):</strong> Google Play or the App Store takes the payment. <a href="https://www.revenuecat.com/privacy">RevenueCat</a> receives a random ID, your purchases in this app, and technical details such as app version and country.</li>
       <li><strong>Google Drive backup (optional):</strong> with the <code>drive.appdata</code> permission, the app saves and reads its own backup files in a hidden folder in your own Drive. It cannot see your other files, and the developer never receives the backups. Your Google email is shown only inside the app. Sign out in Settings, or remove the app's access in your Google Account, which deletes the backups.</li>
       <li><strong>Your phone's own backup:</strong> if your phone backs itself up to Google or Apple, that backup in your own account may include this app's data. You control it in the phone's settings; the developer never receives it.</li>
       <li><strong>Messages and sharing:</strong> a reminder opens WhatsApp with the member's number and the text. Nothing is sent until you press send. Statements, PDF and Excel files leave out phone numbers and transfer details. A backup file holds everything, so keep it safe.</li>
